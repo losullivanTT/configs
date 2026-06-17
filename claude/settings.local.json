@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -d ~/tt*)",
+      "Bash(ls -d ~/tt-metal)",
+      "Bash(grep -iE \"\\\\.\\(py\\)$\")",
+      "Bash(grep -nE \"sampling_rate|n_fft|num_mels|hop_length|win_length|n_mel|= *[0-9]{3,}\" models/tt_dit/models/audio_vae/vocoder_ltx.py)",
+      "Bash(grep -nE \"sampling_rate|n_fft|num_mels|hop_length|win_length|mel_bins|upsample|resblock|shape|=.*[0-9]{2,}|44100|48000|24000|16000\" models/tt_dit/tests/models/ltx/test_audio_components_ltx.py)"
+    ]
+  }
+}

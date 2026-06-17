@@ -1,0 +1,9 @@
+[user]
+	email = losullivan@tenstorrent.com
+	name = losullivanTT
+[credential]
+	helper = store
+[diff]
+	tool = cursor
+[difftool "cursor"]
+	cmd = cursor --wait --diff \"$LOCAL\" \"$REMOTE\"

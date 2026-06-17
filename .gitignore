@@ -1,0 +1,11 @@
+# Safety net: never commit secrets/state, even if accidentally copied in.
+.git-credentials
+.netrc
+.npmrc
+*.credentials.json
+.credentials.json
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+.DS_Store
